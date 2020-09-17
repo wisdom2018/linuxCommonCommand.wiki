@@ -18,4 +18,8 @@ tr [-cdst][--help][--version][第一字符集][第二字符集]
  --help：显示程序用法信息  
 ## wc
  -l,统计行数
+To ignore case sensitivity, use the -i flag and execute the command below
+
+## $ grep -i   
+ -i,to ignore case sensitivity, use the -i
        
