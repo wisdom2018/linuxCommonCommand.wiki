@@ -1,6 +1,7 @@
 Welcome to the linuxCommonCommand wiki!
 ## awk
-https://www.thegeekstuff.com/2010/01/8-powerful-awk-built-in-variables-fs-ofs-rs-ors-nr-nf-filename-fnr/
+https://www.thegeekstuff.com/2010/01/8-powerful-awk-built-in-variables-fs-ofs-rs-ors-nr-nf-filename-fnr/    
+<http://einverne.github.io/post/2018/01/awk.html>
 ## sed
 -e:delete one line
 ## uniq
